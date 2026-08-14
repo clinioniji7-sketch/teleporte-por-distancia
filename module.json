@@ -1,0 +1,13 @@
+{
+  "id": "teleporte-por-distancia",
+  "title": "Teleporte por Distância",
+  "description": "Permite escolher o alcance em metros e o estilo visual do teleporte antes de selecionar o destino.",
+  "version": "1.1.0",
+  "type": "module",
+  "authors": [{"name": "Clinio Niji"}],
+  "compatibility": {"minimum": "14", "verified": "14", "maximum": "14"},
+  "esmodules": ["scripts/teleporte.js"],
+  "url": "https://github.com/clinioniji7-sketch/teleporte-por-distancia",
+  "manifest": "https://raw.githubusercontent.com/clinioniji7-sketch/teleporte-por-distancia/main/module.json",
+  "download": "https://github.com/clinioniji7-sketch/teleporte-por-distancia/releases/download/v1.1.0/teleporte-por-distancia-v1.1.0.zip"
+}
